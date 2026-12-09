@@ -1,0 +1,8 @@
+# Copy to terraform.tfvars and adjust.
+region              = "ap-southeast-1"
+cluster_name        = "demo-ack"
+cluster_spec        = "ack.pro.small"
+instance_types      = ["ecs.g7.large", "ecs.g6.large"]
+node_desired_size   = 2
+autoscaling_enabled = false
+monitoring_enabled  = false
