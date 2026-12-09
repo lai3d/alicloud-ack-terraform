@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Two Terraform root modules for a managed ACK (Alibaba Cloud Container Service for Kubernetes) cluster, written with plain `alicloud_*` resources to mirror the sibling repos (`terraform-azure-aks`, `gcp-gke-terraform`, `aws-eks-terraform`). Provider `aliyun/alicloud ~> 2.0`. **Not yet applied to a live account** — treat add-on names/configs as unverified until a real apply.
+Two Terraform root modules for a managed ACK (Alibaba Cloud Container Service for Kubernetes) cluster, written with plain `alicloud_*` resources to mirror the sibling repos (`azure-aks-terraform`, `gcp-gke-terraform`, `aws-eks-terraform`). Provider `aliyun/alicloud ~> 2.0`. **Not yet applied to a live account** — treat add-on names/configs as unverified until a real apply.
 
 - `bootstrap/` — OSS state bucket (`prevent_destroy`) + Tablestore instance/table for locks. Local state.
 - `terraform/` — VPC, vSwitches, NAT, ACK cluster, node pool. `oss` backend, partial config; `bucket`/`region`/`tablestore_endpoint`/`tablestore_table` in gitignored `terraform/backend.hcl`.
