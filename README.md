@@ -16,7 +16,7 @@ Terraform config for a managed Kubernetes cluster on Alibaba Cloud (**ACK Pro**)
 
 > **Status:** validated with `terraform validate` against `aliyun/alicloud` 2.x, but not yet applied to a live account. Add-on names/configs and instance availability may need adjusting on first deployment.
 
-Sibling repos: [terraform-azure-aks](https://github.com/lai3d/terraform-azure-aks) · [gcp-gke-terraform](https://github.com/lai3d/gcp-gke-terraform) · [aws-eks-terraform](https://github.com/lai3d/aws-eks-terraform) · [kubeadm-on-aws](https://github.com/lai3d/kubeadm-on-aws).
+Sibling repos: [terraform-azure-aks](https://github.com/lai3d/terraform-azure-aks) (AKS) · [gcp-gke-terraform](https://github.com/lai3d/gcp-gke-terraform) (GKE) · [aws-eks-terraform](https://github.com/lai3d/aws-eks-terraform) (EKS) · [tencentcloud-tke-terraform](https://github.com/lai3d/tencentcloud-tke-terraform) (TKE) · [digitalocean-doks-terraform](https://github.com/lai3d/digitalocean-doks-terraform) (DOKS) · [kubeadm-on-aws](https://github.com/lai3d/kubeadm-on-aws) (self-managed, no EKS).
 
 ## Layout
 
